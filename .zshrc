@@ -13,6 +13,7 @@ compinit
 
 export PATH="$PATH:$HOME/.local/bin"
 export PATH="$HOME/.tmuxifier/bin:$PATH"
+export MANPAGER="sh -c 'col -bx | bat -l man -p'"
 
 eval "$(oh-my-posh init zsh --config ~/.cache/oh-my-posh/themes/dracula.omp.json)"
 eval "$(tmuxifier init -)"
